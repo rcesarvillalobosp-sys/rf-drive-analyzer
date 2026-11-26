@@ -1,0 +1,18 @@
+{
+  "note": "Alias de cabeceras aceptados por el importador. La comparacion normaliza mayusculas, acentos, unidades entre parentesis y separadores. Anadir alias propios aqui o pasar --mapping con un JSON equivalente.",
+  "aliases": {
+    "latitude": ["lat", "latitude", "latitud", "gps_lat", "gps_latitude", "lat_deg", "y"],
+    "longitude": ["lon", "lng", "long", "longitude", "longitud", "gps_lon", "gps_lng", "gps_longitude", "lon_deg", "x"],
+    "timestamp": ["timestamp", "time", "datetime", "date_time", "fecha", "fecha_hora", "ts", "utc", "gps_time"],
+    "rsrp_dbm": ["rsrp", "rsrp_dbm", "ss_rsrp", "ssb_rsrp", "lte_rsrp", "rsrp_rx", "rsrp_dbm_5g", "nrsrp"],
+    "rsrq_db": ["rsrq", "rsrq_db", "ss_rsrq", "ssb_rsrq", "lte_rsrq", "rsrq_rx", "nrsrq"],
+    "sinr_db": ["sinr", "sinr_db", "ss_sinr", "ssb_sinr", "lte_sinr", "sinr_rx", "snr", "snr_db"],
+    "pci": ["pci", "physcellid", "physical_cell_id", "cell_pci", "serving_pci"],
+    "cell_id": ["cell_id", "cellid", "cell", "eci", "nci", "cgi", "serving_cell", "serving_cell_id", "celda"],
+    "band": ["band", "banda", "freq_band", "nrarfcn_band", "lte_band"],
+    "technology": ["technology", "tech", "rat", "network_type", "tipo_red", "standard"],
+    "speed_kmh": ["speed", "speed_kmh", "velocity", "velocidad", "gps_speed", "speed_km_h"],
+    "altitude_m": ["altitude", "altitude_m", "altura", "elevation", "gps_altitude"],
+    "operator": ["operator", "mno", "carrier", "operador", "plmn", "network_operator"]
+  }
+}
